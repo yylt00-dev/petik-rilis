@@ -2,8 +2,23 @@
 
 Salin, terjemahkan, dan scan teks di Android lewat satu ikon mengambang. Android 8.0 ke atas.
 
-**[Unduh Petik 1.0.9](https://raw.githubusercontent.com/yylt00-dev/petik-rilis/main/Petik-1.0.9.apk)**
+**[Unduh Petik 1.0.10](https://raw.githubusercontent.com/yylt00-dev/petik-rilis/main/Petik-1.0.10.apk)**
 
-Scanner kamera dan foto, ekspor PDF/Word/TXT, panduan awal, dan cek pembaruan.
+Versi berikutnya muncul otomatis di dalam aplikasi.
 
-Setelah terpasang, versi berikutnya bisa dicek dan dipasang dari dalam aplikasi (Setelan, bagian Pembaruan).
+## Riwayat perubahan
+
+### 1.0.10
+
+- Tampilan baru yang lebih rapi, dengan tab Beranda, Terjemahan, dan Pengaturan
+- Mode terang, gelap, atau ikut sistem
+- Pembaruan muncul otomatis lengkap dengan daftar perubahannya, dan bisa ditunda atau dilewati
+- Halaman khusus untuk tampilan ikon, daftar API, dan bahasa offline
+- Halaman Tentang aplikasi dengan kontak pengembang
+
+### 1.0.9
+
+- Scanner kamera dan foto, dengan terjemahan yang menimpa tulisannya
+- Ekspor ke PDF, Word, TXT, dan catatan
+- Panduan saat pertama dibuka dan cek pembaruan
+- Teks Indonesia tidak lagi dikira Melayu
