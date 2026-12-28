@@ -2,11 +2,18 @@
 
 Salin, terjemahkan, dan scan teks di Android lewat satu ikon mengambang. Android 8.0 ke atas.
 
-**[Unduh Petik 1.0.13](https://raw.githubusercontent.com/yylt00-dev/petik-rilis/main/Petik-1.0.13.apk)**
+**[Unduh Petik 1.0.14](https://raw.githubusercontent.com/yylt00-dev/petik-rilis/main/Petik-1.0.14.apk)**
 
 Versi berikutnya muncul otomatis di dalam aplikasi.
 
 ## Riwayat perubahan
+
+### 1.0.14
+
+- Tulisan Arab di gambar sekarang bisa disalin dan diterjemahkan
+- Cara baca Arab dalam huruf Latin tidak lagi dikira bahasa Vietnam
+- Dengan API AI: lebih banyak bahasa, dan opsi Baca gambar dengan AI
+- 22 ikon Piko: ekspresi, peci, hijab, koki, dan lainnya
 
 ### 1.0.13
 

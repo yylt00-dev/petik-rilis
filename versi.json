@@ -1,11 +1,21 @@
 {
-  "nomor": 13,
-  "nama": "1.0.13",
-  "catatan": "• Sisa berkas pembaruan lama dibuang otomatis, jadi penyimpanan tidak menumpuk\n• Keterangan ukuran bahasa offline lebih jelas",
-  "ukuran": 29489108,
-  "sha256": "86c970f7ba6e4830d719c332401b1824c18b423bd2b21434604cb25ab8d9d5b0",
-  "berkas": "Petik-1.0.13.apk",
+  "nomor": 14,
+  "nama": "1.0.14",
+  "catatan": "• Tulisan Arab di gambar sekarang bisa disalin dan diterjemahkan\n• Cara baca Arab dalam huruf Latin tidak lagi dikira bahasa Vietnam\n• Dengan API AI: lebih banyak bahasa, dan opsi Baca gambar dengan AI\n• 22 ikon Piko: ekspresi, peci, hijab, koki, dan lainnya",
+  "ukuran": 36536074,
+  "sha256": "37374fcbcf7a72a11ca92fbe7db2b950c5f2bb284fb400b5e30dd15c582cfa1f",
+  "berkas": "Petik-1.0.14.apk",
   "riwayat": [
+    {
+      "nomor": 14,
+      "nama": "1.0.14",
+      "catatan": [
+        "Tulisan Arab di gambar sekarang bisa disalin dan diterjemahkan",
+        "Cara baca Arab dalam huruf Latin tidak lagi dikira bahasa Vietnam",
+        "Dengan API AI: lebih banyak bahasa, dan opsi Baca gambar dengan AI",
+        "22 ikon Piko: ekspresi, peci, hijab, koki, dan lainnya"
+      ]
+    },
     {
       "nomor": 13,
       "nama": "1.0.13",
