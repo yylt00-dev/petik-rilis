@@ -2,11 +2,17 @@
 
 Salin, terjemahkan, dan scan teks di Android lewat satu ikon mengambang. Android 8.0 ke atas.
 
-**[Unduh Petik 1.0.10](https://raw.githubusercontent.com/yylt00-dev/petik-rilis/main/Petik-1.0.10.apk)**
+**[Unduh Petik 1.0.11](https://raw.githubusercontent.com/yylt00-dev/petik-rilis/main/Petik-1.0.11.apk)**
 
 Versi berikutnya muncul otomatis di dalam aplikasi.
 
 ## Riwayat perubahan
+
+### 1.0.11
+
+- Kenalan dengan Piko, maskot Petik, di Beranda, panduan, dan scanner
+- Piko bisa dipilih sebagai ikon mengambang, lewat Pengaturan lalu Tampilan ikon
+- Piko memberi tahu kalau foto yang discan tidak ada teksnya
 
 ### 1.0.10
 

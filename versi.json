@@ -1,11 +1,20 @@
 {
-  "nomor": 10,
-  "nama": "1.0.10",
-  "catatan": "• Tampilan baru yang lebih rapi, dengan tab Beranda, Terjemahan, dan Pengaturan\n• Mode terang, gelap, atau ikut sistem\n• Pembaruan muncul otomatis lengkap dengan daftar perubahannya, dan bisa ditunda atau dilewati\n• Halaman khusus untuk tampilan ikon, daftar API, dan bahasa offline\n• Halaman Tentang aplikasi dengan kontak pengembang",
-  "ukuran": 55351440,
-  "sha256": "92a56a968024b73152781dd9ceaf6b7b5128e3584137cb25b005c185ddd0d2e8",
-  "berkas": "Petik-1.0.10.apk",
+  "nomor": 11,
+  "nama": "1.0.11",
+  "catatan": "• Kenalan dengan Piko, maskot Petik, di Beranda, panduan, dan scanner\n• Piko bisa dipilih sebagai ikon mengambang, lewat Pengaturan lalu Tampilan ikon\n• Piko memberi tahu kalau foto yang discan tidak ada teksnya",
+  "ukuran": 55581144,
+  "sha256": "3b326b86807bb6875428d331432f316a666c676b41a21ce54ae2de9c514d8979",
+  "berkas": "Petik-1.0.11.apk",
   "riwayat": [
+    {
+      "nomor": 11,
+      "nama": "1.0.11",
+      "catatan": [
+        "Kenalan dengan Piko, maskot Petik, di Beranda, panduan, dan scanner",
+        "Piko bisa dipilih sebagai ikon mengambang, lewat Pengaturan lalu Tampilan ikon",
+        "Piko memberi tahu kalau foto yang discan tidak ada teksnya"
+      ]
+    },
     {
       "nomor": 10,
       "nama": "1.0.10",
