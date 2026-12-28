@@ -1,11 +1,19 @@
 {
-  "nomor": 11,
-  "nama": "1.0.11",
-  "catatan": "• Kenalan dengan Piko, maskot Petik, di Beranda, panduan, dan scanner\n• Piko bisa dipilih sebagai ikon mengambang, lewat Pengaturan lalu Tampilan ikon\n• Piko memberi tahu kalau foto yang discan tidak ada teksnya",
-  "ukuran": 55581144,
-  "sha256": "3b326b86807bb6875428d331432f316a666c676b41a21ce54ae2de9c514d8979",
-  "berkas": "Petik-1.0.11.apk",
+  "nomor": 12,
+  "nama": "1.0.12",
+  "catatan": "• Unduhan jauh lebih kecil: dari 55 MB menjadi sekitar 29 MB\n• Fitur, bahasa, dan kualitas terjemahan tetap sama",
+  "ukuran": 29489540,
+  "sha256": "30f5e263c80ed0c57aad962ad227e2184125c41de2b9866fbe5df7be2a0328de",
+  "berkas": "Petik-1.0.12.apk",
   "riwayat": [
+    {
+      "nomor": 12,
+      "nama": "1.0.12",
+      "catatan": [
+        "Unduhan jauh lebih kecil: dari 55 MB menjadi sekitar 29 MB",
+        "Fitur, bahasa, dan kualitas terjemahan tetap sama"
+      ]
+    },
     {
       "nomor": 11,
       "nama": "1.0.11",

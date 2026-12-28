@@ -2,11 +2,16 @@
 
 Salin, terjemahkan, dan scan teks di Android lewat satu ikon mengambang. Android 8.0 ke atas.
 
-**[Unduh Petik 1.0.11](https://raw.githubusercontent.com/yylt00-dev/petik-rilis/main/Petik-1.0.11.apk)**
+**[Unduh Petik 1.0.12](https://raw.githubusercontent.com/yylt00-dev/petik-rilis/main/Petik-1.0.12.apk)**
 
 Versi berikutnya muncul otomatis di dalam aplikasi.
 
 ## Riwayat perubahan
+
+### 1.0.12
+
+- Unduhan jauh lebih kecil: dari 55 MB menjadi sekitar 29 MB
+- Fitur, bahasa, dan kualitas terjemahan tetap sama
 
 ### 1.0.11
 
