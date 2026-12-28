@@ -1,11 +1,19 @@
 {
-  "nomor": 12,
-  "nama": "1.0.12",
-  "catatan": "• Unduhan jauh lebih kecil: dari 55 MB menjadi sekitar 29 MB\n• Fitur, bahasa, dan kualitas terjemahan tetap sama",
-  "ukuran": 29489540,
-  "sha256": "30f5e263c80ed0c57aad962ad227e2184125c41de2b9866fbe5df7be2a0328de",
-  "berkas": "Petik-1.0.12.apk",
+  "nomor": 13,
+  "nama": "1.0.13",
+  "catatan": "• Sisa berkas pembaruan lama dibuang otomatis, jadi penyimpanan tidak menumpuk\n• Keterangan ukuran bahasa offline lebih jelas",
+  "ukuran": 29489108,
+  "sha256": "86c970f7ba6e4830d719c332401b1824c18b423bd2b21434604cb25ab8d9d5b0",
+  "berkas": "Petik-1.0.13.apk",
   "riwayat": [
+    {
+      "nomor": 13,
+      "nama": "1.0.13",
+      "catatan": [
+        "Sisa berkas pembaruan lama dibuang otomatis, jadi penyimpanan tidak menumpuk",
+        "Keterangan ukuran bahasa offline lebih jelas"
+      ]
+    },
     {
       "nomor": 12,
       "nama": "1.0.12",
